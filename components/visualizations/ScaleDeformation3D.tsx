@@ -9,8 +9,7 @@ export const ScaleDeformation3D: React.FC = () => {
   // Sigma ~ 1 + Density. Length ~ 1/Sigma
   const scaleFactor = 1 / (1 + density * 2); 
   const metricTension = (density * 10).toFixed(2);
-  const planckScaleApparent = (1.616 * scaleFactor).toFixed(3);
-
+  
   useEffect(() => {
     if (window.MathJax && window.MathJax.typesetPromise && containerRef.current) {
       window.MathJax.typesetPromise([containerRef.current]).catch(err => console.log(err));
